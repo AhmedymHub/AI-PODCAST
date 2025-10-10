@@ -105,10 +105,6 @@ async function onSubmit(data: z.infer<typeof formSchema>) {
     
   } catch (error) {
     console.error(error);
-    toast({
-      title: 'Error',
-      variant: 'destructive',
-    })
     setIsSubmitting(false);
     
   }
